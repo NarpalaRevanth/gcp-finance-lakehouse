@@ -1,0 +1,11 @@
+# Secrets & credentials (NEVER commit these!)
+*.json
+!docs/*.schema.json
+.env
+
+# Local data files & Python cache
+*.csv
+*.parquet
+__pycache__/
+*.pyc
+.venv/
