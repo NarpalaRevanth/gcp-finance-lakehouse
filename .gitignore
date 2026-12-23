@@ -9,3 +9,7 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Generated local Bronze data & JSON Lines files
+local_data/
+*.jsonl
